@@ -1,0 +1,30 @@
+# Sample Book Content
+
+## Chapter 1: Introduction
+
+This is a sample book for demonstrating the PDF AI processing pipeline. The system can extract text from PDF files and store it in a vector database for later querying.
+
+The main components of this system include:
+- PDF text extraction using pdfplumber
+- Text chunking for efficient processing
+- Vector database storage using ChromaDB
+- Language model interaction for querying
+
+## Chapter 2: System Architecture
+
+The pipeline follows a simple architecture:
+1. PDF processing module extracts text
+2. Text is split into manageable chunks
+3. Chunks are stored in vector database
+4. Query engine uses vector search to find relevant context
+5. LLM generates responses based on the context
+
+## Chapter 3: Implementation Details
+
+The implementation uses:
+- Python for the core logic
+- pdfplumber for PDF text extraction
+- ChromaDB for vector storage
+- OpenAI API for language model interactions
+
+This approach allows for efficient querying of large PDF documents by finding relevant chunks and using them to generate contextual responses.

@@ -1,0 +1,5 @@
+pdfplumber
+chromadb==0.4.24
+python-dotenv
+requests
+fpdf

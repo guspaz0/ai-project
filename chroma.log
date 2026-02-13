@@ -1,0 +1,40 @@
+[33mWARNING[0m:  [12-02-2026 17:36:03] chroma_server_nofile is set to 65535, but this is less than current soft limit of 1048575. chroma_server_nofile will not be set.
+[32mINFO[0m:     [12-02-2026 17:36:04] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [12-02-2026 17:36:04] Starting component System
+[36mDEBUG[0m:    [12-02-2026 17:36:04] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [12-02-2026 17:36:04] Starting component SimpleAssignmentPolicy
+[36mDEBUG[0m:    [12-02-2026 17:36:04] Starting component SqliteDB
+[36mDEBUG[0m:    [12-02-2026 17:36:04] Starting component QuotaEnforcer
+[36mDEBUG[0m:    [12-02-2026 17:36:04] Starting component Posthog
+[36mDEBUG[0m:    [12-02-2026 17:36:04] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [12-02-2026 17:36:04] Starting component SegmentAPI
+[32mINFO[0m:     [12-02-2026 17:36:04] Started server process [[36m50270[0m]
+[32mINFO[0m:     [12-02-2026 17:36:04] Waiting for application startup.
+[32mINFO[0m:     [12-02-2026 17:36:04] Application startup complete.
+[32mINFO[0m:     [12-02-2026 17:36:04] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)
+[32mINFO[0m:     [12-02-2026 17:40:49] Shutting down
+[32mINFO[0m:     [12-02-2026 17:40:49] Waiting for application shutdown.
+[36mDEBUG[0m:    [12-02-2026 17:40:49] Stopping component System
+[36mDEBUG[0m:    [12-02-2026 17:40:49] Stopping component SegmentAPI
+[36mDEBUG[0m:    [12-02-2026 17:40:49] Stopping component LocalSegmentManager
+[36mDEBUG[0m:    [12-02-2026 17:40:49] Stopping component Posthog
+[36mDEBUG[0m:    [12-02-2026 17:40:49] Stopping component QuotaEnforcer
+[36mDEBUG[0m:    [12-02-2026 17:40:49] Stopping component SqliteDB
+[36mDEBUG[0m:    [12-02-2026 17:40:49] Stopping component SimpleAssignmentPolicy
+[36mDEBUG[0m:    [12-02-2026 17:40:49] Stopping component OpenTelemetryClient
+[32mINFO[0m:     [12-02-2026 17:40:49] Application shutdown complete.
+[32mINFO[0m:     [12-02-2026 17:40:49] Finished server process [[36m50270[0m]
+[33mWARNING[0m:  [12-02-2026 17:40:56] chroma_server_nofile is set to 65535, but this is less than current soft limit of 1048575. chroma_server_nofile will not be set.
+[32mINFO[0m:     [12-02-2026 17:40:56] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [12-02-2026 17:40:56] Starting component System
+[36mDEBUG[0m:    [12-02-2026 17:40:56] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [12-02-2026 17:40:56] Starting component SimpleAssignmentPolicy
+[36mDEBUG[0m:    [12-02-2026 17:40:56] Starting component SqliteDB
+[36mDEBUG[0m:    [12-02-2026 17:40:56] Starting component QuotaEnforcer
+[36mDEBUG[0m:    [12-02-2026 17:40:56] Starting component Posthog
+[36mDEBUG[0m:    [12-02-2026 17:40:56] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [12-02-2026 17:40:56] Starting component SegmentAPI
+[32mINFO[0m:     [12-02-2026 17:40:56] Started server process [[36m51291[0m]
+[32mINFO[0m:     [12-02-2026 17:40:56] Waiting for application startup.
+[32mINFO[0m:     [12-02-2026 17:40:56] Application startup complete.
+[32mINFO[0m:     [12-02-2026 17:40:56] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)

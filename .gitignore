@@ -1,0 +1,5 @@
+.env
+chroma_data/
+chroma/
+compatible_env/
+*.pdf

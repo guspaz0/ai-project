@@ -1,0 +1,7 @@
+# Fixed requirements file for macOS with Intel Silicon
+pdfplumber
+chromadb==0.4.24
+python-dotenv
+requests
+fpdf
+numpy<2.0
